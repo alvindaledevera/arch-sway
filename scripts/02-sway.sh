@@ -34,6 +34,10 @@ PKGS=(
     # slurp                  # selection tool for grim
     # ttf-dejavu
     # ttf-liberation
+
+    # Notification Daemon (Optional / Recommended for Sway popups)
+    mako
+    libnotify
 )
 
 sudo pacman -S --needed --noconfirm "${PKGS[@]}"
